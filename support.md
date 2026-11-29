@@ -14,6 +14,10 @@ allergy action plans, in one place.
 
 Email **[support@oittracker.com](mailto:support@oittracker.com)**.
 
+Please do not include health details, payment-card numbers, or passwords in a
+support message. We need only what the app did, what you expected, and your
+device and app version.
+
 We answer within two business days. Including your device model and iOS
 version usually saves a round trip.
 
