@@ -8,7 +8,7 @@ title: "Privacy Policy"
 
 **Effective Date:** January 2, 2026
 
-**Last Updated:** November 5, 2026
+**Last Updated:** November 29, 2026
 
 Jones Technical Enterprises, LLC ("we," "us," or "our") operates the OIT Tracker mobile application (the "App"). This Privacy Policy explains what information we collect, why we use it, when we disclose it, how long we keep it, and the choices available to you.
 
@@ -28,7 +28,7 @@ Depending on the features you use, you may provide:
 - **Clinician and emergency information:** Optional clinician or clinic contact details, emergency contacts, medications, treatment instructions, and information saved from an emergency action plan.
 - **Photos and documents:** Child photos and action-plan page images are stored on your device. Child photos are never uploaded. An action-plan image leaves your device only if you choose and consent to AI-assisted entry, as described below.
 - **Caregiver information:** A caregiver's email address, requested permission level, and sharing status when you invite someone to access a child's records.
-- **Support communications:** Information you choose to include when contacting us.
+- **Support communications:** Information you choose to include when contacting us. Please do not include health details, payment-card numbers, or passwords in a support message. We need only what the App did, what you expected, and your device and App version.
 
 Free-text fields and documents may contain additional information you choose to provide.
 
@@ -61,7 +61,9 @@ We use information to:
 - Understand feature use, diagnose problems, secure the service, and improve the App
 - Comply with applicable law
 
-### Optional AI-Assisted Features
+We may use third-party tools, including automated and AI-assisted tools, to help us respond to support requests promptly and accurately.
+
+### Optional In-App AI-Assisted Features
 
 If you choose and consent to an AI-assisted feature, the information you submit (today, an action-plan page image) is sent to a cloud AI processor to extract or organize information for your review. Our backend does not store the submitted information or the processor's response. The processor does not use the information to train models and does not retain it after processing, except for limited security-related processing. Only the information you review and save becomes part of the synchronized health record.
 
@@ -79,6 +81,7 @@ We disclose only the information needed for the following purposes:
 | Optional AI document processor | An action-plan image and the extraction response, only when you request AI-assisted entry | Extract information for your review |
 | Authentication and app-store providers | Authentication identifier, optional email address, and subscription or purchase status | Sign-in, identity, payment, and subscription management |
 | Communications providers | Contact and account information needed to deliver emails you request, such as waitlist and caregiver-invitation emails | Send requested waitlist or caregiver-invitation emails |
+| Support service providers | Support messages you send us, including attachments | Receive, organize, and respond to support requests |
 | People you authorize | The child and health records allowed by the permission you select | Provide family sharing |
 | Legal or regulatory recipients | Information legally required in the circumstances | Comply with valid legal process or applicable law |
 
@@ -121,6 +124,7 @@ If we discover a breach involving identifiable health information, we will inves
 - **Product telemetry:** We retain usage analytics and diagnostic events for as long as they are useful for understanding feature use, diagnosing problems, and improving the App. Telemetry already transmitted is not removed by the in-App account-deletion flow. While telemetry remains linkable, contact support before deleting the account if you want us to authenticate and process a deletion request for those records.
 - **Security and change records:** To secure the App and diagnose synchronization problems, we keep a record of which device created, updated, or deleted each item, together with timestamps. These records use internal identifiers and the type of item changed; they do not contain names, notes, or the contents of a record, although the type of item can indicate treatment activity. We retain these records only as long as needed for those purposes and then delete them, and they are also deleted with the rest of your account-linked data when you delete your account.
 - **AI processing:** Our backend does not retain the submitted action-plan image or extraction response. Limited security-related processing by the AI processor may occur as described in Section 2.
+- **Support communications:** We keep support messages, and our records of how each request was handled, for as long as needed to respond and to maintain our business records.
 
 Deleting or revoking access cannot remove information independently retained by an authorized recipient or erase copies stored outside our systems.
 

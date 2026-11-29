@@ -8,7 +8,7 @@ title: "Consumer Health Data Privacy Policy"
 
 **Effective Date:** July 10, 2026
 
-**Last Updated:** August 22, 2026
+**Last Updated:** November 29, 2026
 
 This Consumer Health Data Privacy Policy describes how Jones Technical Enterprises, LLC ("we," "us," or "our") collects, uses, and discloses consumer health data through the OIT Tracker mobile application (the "App"). It supplements our [Privacy Policy](https://oittracker.com/legal/privacy-policy) and applies where U.S. state consumer-health-data laws require it.
 
@@ -26,6 +26,7 @@ OIT Tracker helps families organize oral-immunotherapy records. Information reco
 | Derived treatment information | Dose counts, consistency dates, progress measures, milestones, and related dates | Calculate progress information and maintain cross-device continuity |
 | Health-related product telemetry | Treatment-related feature use, timestamps, limited dose or sickness information, App and device information, subscription tier, and identifiers | Understand feature use, diagnose problems, secure the service, and improve the App |
 | Health-record identifiers | Account, App-installation, child, family, and caregiver-sharing identifiers | Authenticate users, associate and synchronize records, enforce permissions, secure the App, and respond to requests |
+| Support communications | Health details you choose to include in a message or attachment you send us | Respond to your request and resolve the problem you report |
 
 We do not collect precise geolocation, genetic data, biometric-identification templates, or reproductive or sexual health information as dedicated App fields. Free-text fields and documents may contain additional information a user chooses to provide. Do not enter information that is not needed to use the App.
 
@@ -55,6 +56,7 @@ Depending on the features a user chooses, we disclose or make available the foll
 |---|---|---|
 | Cloud hosting and operations processors | Account-linked health records, derived treatment information, health-related telemetry, and record identifiers | Host, secure, process, and synchronize the App |
 | Optional AI document processor | An action-plan image and extraction response, only when the user requests and consents to AI-assisted entry | Extract information for the user to review; the information is not used to train models and is not retained after processing except for limited security-related processing |
+| Support service providers | Health details you choose to include in a support message | Respond to your request |
 | People selected by the family owner | Child and treatment records allowed by the selected role and visibility settings | Provide family sharing requested by the owner |
 | Legal and regulatory recipients | Only the consumer health data legally required in the circumstances | Comply with valid legal process or applicable law |
 
