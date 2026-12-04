@@ -8,7 +8,7 @@ title: "Consumer Health Data Privacy Policy"
 
 **Effective Date:** July 10, 2026
 
-**Last Updated:** November 29, 2026
+**Last Updated:** December 3, 2026
 
 This Consumer Health Data Privacy Policy describes how Jones Technical Enterprises, LLC ("we," "us," or "our") collects, uses, and discloses consumer health data through the OIT Tracker mobile application (the "App"). It supplements our [Privacy Policy](https://oittracker.com/legal/privacy-policy) and applies where U.S. state consumer-health-data laws require it.
 
@@ -21,9 +21,9 @@ OIT Tracker helps families organize oral-immunotherapy records. Information reco
 | Category | Examples | Purposes |
 |---|---|---|
 | Child and treatment profile information | Name or nickname, optional date of birth, allergens, treatment details, and clinician contacts | Create profiles, organize records, and provide requested App features |
-| Treatment and care records | Dose history, reactions, symptoms, sickness periods, notes, care instructions, medications, schedules, and saved emergency-action information | Record and display treatment activity, synchronize records, and make records available to people the family owner authorizes |
+| Treatment and care records | Dose history, reactions, symptoms, sickness periods, notes, care instructions, medications, schedules, saved emergency-action information, and the time zone each entry was logged in | Record and display treatment activity, synchronize records, and make records available to people the family owner authorizes |
 | Action-plan documents | Page images stored on-device and information extracted from or saved from a document | Display the document and organize information the user chooses to save; if the user consents to AI-assisted entry, process an image transiently to extract information for review |
-| Derived treatment information | Dose counts, consistency dates, progress measures, milestones, and related dates | Calculate progress information and maintain cross-device continuity |
+| Progress figures | Dose counts, consistency dates, progress measures, milestones, and related dates | Calculate progress information and maintain cross-device continuity |
 | Health-related product telemetry | Treatment-related feature use, timestamps, limited dose or sickness information, App and device information, subscription tier, and identifiers | Understand feature use, diagnose problems, secure the service, and improve the App |
 | Health-record identifiers | Account, App-installation, child, family, and caregiver-sharing identifiers | Authenticate users, associate and synchronize records, enforce permissions, secure the App, and respond to requests |
 | Support communications | Health details you choose to include in a message or attachment you send us | Respond to your request and resolve the problem you report |
@@ -42,7 +42,7 @@ We collect consumer health data from these categories of sources:
 - **The App and device:** Technical information, identifiers, timestamps, and product telemetry generated through App use.
 - **User-supplied documents:** Information contained in an action plan or other material a user chooses to provide. Information originating with a clinician reaches us only when a user supplies it.
 - **Authentication and subscription services:** Account identifiers, an optional email address, and subscription status.
-- **Information we derive:** Treatment-progress information calculated from records already supplied through the App.
+- **Information we calculate:** Progress figures calculated from records already supplied through the App.
 
 We do not collect consumer health data about a user's activities over time across unaffiliated websites or online services.
 
@@ -54,7 +54,7 @@ Depending on the features a user chooses, we disclose or make available the foll
 
 | Recipient Category | Consumer Health Data | Purpose |
 |---|---|---|
-| Cloud hosting and operations processors | Account-linked health records, derived treatment information, health-related telemetry, and record identifiers | Host, secure, process, and synchronize the App |
+| Cloud hosting and operations processors | Account-linked health records, progress figures, health-related telemetry, and record identifiers | Host, secure, process, and synchronize the App |
 | Optional AI document processor | An action-plan image and extraction response, only when the user requests and consents to AI-assisted entry | Extract information for the user to review; the information is not used to train models and is not retained after processing except for limited security-related processing |
 | Support service providers | Health details you choose to include in a support message | Respond to your request |
 | People selected by the family owner | Child and treatment records allowed by the selected role and visibility settings | Provide family sharing requested by the owner |

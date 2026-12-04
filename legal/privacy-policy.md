@@ -8,7 +8,7 @@ title: "Privacy Policy"
 
 **Effective Date:** January 2, 2026
 
-**Last Updated:** November 29, 2026
+**Last Updated:** December 3, 2026
 
 Jones Technical Enterprises, LLC ("we," "us," or "our") operates the OIT Tracker mobile application (the "App"). This Privacy Policy explains what information we collect, why we use it, when we disclose it, how long we keep it, and the choices available to you.
 
@@ -24,7 +24,7 @@ Depending on the features you use, you may provide:
 
 - **Account information:** An authentication identifier, optional email address, optional display name, a device-generated identifier used for offline synchronization, and subscription status from the app-store provider. We do not receive your account password from the authentication provider or your payment-card details from the app-store provider.
 - **Age-eligibility information:** The App uses your date of birth on your device to determine whether you are an adult or an authorized minor age 13 or older, then discards the date. We store only the resulting eligibility class and the date of the check. If the user is under 13, the App does not create an account or collect usage data from that user.
-- **Child and treatment information:** A child's first name or nickname, allergens, treatment details, dose history, reactions, sickness-mode periods, notes, care instructions, and derived treatment-progress information.
+- **Child and treatment information:** A child's first name or nickname, allergens, treatment details, dose history, reactions, sickness-mode periods, notes, care instructions, progress figures we calculate from the dose history, and for each entry, the time zone your phone was set to when it was logged (for example, "Pacific Time"), so the entry shows the time it actually happened. This is your phone's time-zone setting, not your precise location.
 - **Clinician and emergency information:** Optional clinician or clinic contact details, emergency contacts, medications, treatment instructions, and information saved from an emergency action plan.
 - **Photos and documents:** Child photos and action-plan page images are stored on your device. Child photos are never uploaded. An action-plan image leaves your device only if you choose and consent to AI-assisted entry, as described below.
 - **Caregiver information:** A caregiver's email address, requested permission level, and sharing status when you invite someone to access a child's records.
@@ -77,7 +77,7 @@ We disclose only the information needed for the following purposes:
 
 | Recipient Category | Information Disclosed | Purpose |
 |---|---|---|
-| Cloud hosting and operations providers | Account information, synchronized health records, derived metrics, technical information, and product telemetry | Host, secure, process, and synchronize the App |
+| Cloud hosting and operations providers | Account information, synchronized health records, progress figures calculated from those health records, technical information, and product telemetry | Host, secure, process, and synchronize the App |
 | Optional AI document processor | An action-plan image and the extraction response, only when you request AI-assisted entry | Extract information for your review |
 | Authentication and app-store providers | Authentication identifier, optional email address, and subscription or purchase status | Sign-in, identity, payment, and subscription management |
 | Communications providers | Contact and account information needed to deliver emails you request, such as waitlist and caregiver-invitation emails | Send requested waitlist or caregiver-invitation emails |
@@ -120,7 +120,7 @@ If we discover a breach involving identifiable health information, we will inves
 ## 5. Retention and Deletion
 
 - **Active and inactive accounts:** We retain account and health data while the account is active. If an account remains inactive for an extended period, we may delete the account data after attempting to notify you using available contact information and giving you an opportunity to keep the account active by signing in.
-- **Account deletion:** After you delete an account, we retain account-linked data for a 90-day recovery period and then permanently delete it. Synchronized health records, derived treatment-progress information, and family-sharing records follow this lifecycle.
+- **Account deletion:** After you delete an account, we retain account-linked data for a 90-day recovery period and then permanently delete it. Synchronized health records, progress figures calculated from them, and family-sharing records follow this lifecycle.
 - **Product telemetry:** We retain usage analytics and diagnostic events for as long as they are useful for understanding feature use, diagnosing problems, and improving the App. Telemetry already transmitted is not removed by the in-App account-deletion flow. While telemetry remains linkable, contact support before deleting the account if you want us to authenticate and process a deletion request for those records.
 - **Security and change records:** To secure the App and diagnose synchronization problems, we keep a record of which device created, updated, or deleted each item, together with timestamps. These records use internal identifiers and the type of item changed; they do not contain names, notes, or the contents of a record, although the type of item can indicate treatment activity. We retain these records only as long as needed for those purposes and then delete them, and they are also deleted with the rest of your account-linked data when you delete your account.
 - **AI processing:** Our backend does not retain the submitted action-plan image or extraction response. Limited security-related processing by the AI processor may occur as described in Section 2.
