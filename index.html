@@ -111,16 +111,14 @@
       transition: background 0.2s ease, transform 0.15s ease;
     }
     .hero-actions .btn-primary:hover { background: #6ee0cc; transform: translateY(-1px); color: var(--navy-deep); }
-    .hero-actions .app-store-placeholder {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 0.75rem 1.25rem; border-radius: 10px;
-      border: 1px dashed rgba(255,255,255,0.12);
-      color: var(--muted); font-size: 0.8125rem;
-      cursor: not-allowed;
+    /* Apple's official badge artwork, unmodified. Apple's rule: at least 40px tall on screen. */
+    .hero-actions .app-store-badge {
+      display: inline-block; border-radius: 9px; line-height: 0;
+      transition: transform 0.15s ease;
     }
-    .hero-actions .app-store-placeholder svg {
-      width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.75;
-    }
+    .hero-actions .app-store-badge img { display: block; height: 52px; width: auto; }
+    .hero-actions .app-store-badge:hover { transform: translateY(-1px); }
+    .hero-actions .app-store-badge:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
 
     .hero-phone { position: relative; z-index: 1; display: flex; justify-content: center; }
 
@@ -205,46 +203,6 @@
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
     .cta h2 { font-size: 1.5rem; font-weight: 600; color: var(--white); margin-bottom: 0.5rem; letter-spacing: -0.02em; }
     .cta > p { font-size: 0.9375rem; color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6; }
-    .signup-form { display: flex; gap: 0.625rem; max-width: 420px; margin: 0 auto 0.875rem; }
-    .hero-signup-form { margin: 0; width: 100%; max-width: 420px; }
-    .signup-form input[type="email"] {
-      flex: 1; padding: 0.75rem 1rem; border-radius: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.08); background: var(--navy-card);
-      color: var(--text-bright); font-family: inherit; font-size: 0.875rem;
-      outline: none; transition: border-color 0.2s ease;
-    }
-    .signup-form input[type="email"]::placeholder { color: var(--muted); }
-    .signup-form input[type="email"]:focus { border-color: rgba(93, 212, 192, 0.4); }
-    .signup-form button {
-      padding: 0.75rem 1.5rem; border-radius: 10px; border: none;
-      background: var(--teal); color: var(--navy-deep);
-      font-family: inherit; font-size: 0.875rem; font-weight: 600;
-      cursor: pointer; white-space: nowrap;
-      transition: background 0.2s ease, transform 0.15s ease;
-    }
-    .signup-form button:hover { background: #6ee0cc; transform: translateY(-1px); }
-    .signup-form button:active { transform: translateY(0); }
-
-    .signup-msg {
-      font-size: 0.875rem;
-      text-align: center;
-      max-width: 420px;
-      margin: 0.75rem auto 0;
-      padding: 0.625rem 1rem;
-      border-radius: 10px;
-    }
-    .signup-msg--success {
-      background: var(--teal-dim);
-      color: var(--teal);
-      border: 1px solid rgba(93, 212, 192, 0.25);
-    }
-    .signup-msg--error {
-      background: rgba(248, 113, 113, 0.1);
-      color: #f87171;
-      border: 1px solid rgba(248, 113, 113, 0.25);
-    }
-
-    .signup-note { font-size: 0.75rem; color: #4a5d6e; text-align: center; }
 
     .trust { text-align: center; padding: 3.5rem 2.5rem 3rem; max-width: 640px; margin: 0 auto; }
     .trust-icon { width: 44px; height: 44px; border-radius: 12px; margin-bottom: 1.25rem; opacity: 0.9; }
@@ -287,8 +245,6 @@
     }
     @media (max-width: 640px) {
       nav, .hero, .showcase, .features-section, .cta { padding-left: 1.25rem; padding-right: 1.25rem; }
-      .signup-form { flex-direction: column; }
-      .signup-form button { padding: 0.8125rem 1.5rem; }
       .cta { padding-top: 1.5rem; padding-bottom: 2.5rem; }
       .cta h2 { font-size: 1.25rem; }
       .hero { padding-top: 2rem; padding-bottom: 1.5rem; gap: 1.5rem; }
@@ -357,17 +313,11 @@
         One app to manage your child's Oral Immunotherapy journey &mdash; doses, reactions, allergy plans, and emergency contacts. Less to remember, more peace of mind.
       </p>
       <div class="hero-actions">
-        <form class="signup-form kit-form hero-signup-form"
-              action="https://app.kit.com/forms/9076770/subscriptions"
-              method="post">
-          <input type="email" name="email_address" placeholder="you@example.com"
-                 required autocomplete="email" aria-label="Email address">
-          <button type="submit">Notify Me</button>
-        </form>
-        <span class="app-store-placeholder" title="Coming soon to the App Store">
-          <svg viewBox="0 0 24 24"><path d="M12 20.94c1.5 0 2.75-1.06 3-2.5h-6c.25 1.44 1.5 2.5 3 2.5z"/><path d="M12 2.06C7.75 2.06 4.2 5.52 4.06 9.79c-.17 5.06 4.05 8.98 7.94 11.15 3.89-2.17 8.11-6.09 7.94-11.15C19.8 5.52 16.25 2.06 12 2.06z"/></svg>
-          App Store &mdash; Coming Soon
-        </span>
+        <a class="app-store-badge"
+           href="https://apps.apple.com/us/app/oit-tracker-by-jte/id6771581024">
+          <img src="assets/images/download-on-the-app-store.svg"
+               alt="Download on the App Store" width="156" height="52">
+        </a>
       </div>
     </div>
     <div class="hero-phone">
@@ -552,48 +502,6 @@
         targets.forEach(function (el) { el.classList.add('visible'); });
       }
     });
-  </script>
-
-  <!-- Kit form — AJAX submission -->
-  <script>
-    var kitForms = document.querySelectorAll('.kit-form');
-    kitForms.forEach(function (kitForm) {
-      kitForm.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var btn = kitForm.querySelector('button');
-        var email = kitForm.querySelector('input[name="email_address"]').value;
-        btn.disabled = true;
-        btn.textContent = 'Sending\u2026';
-
-        var prev = kitForm.parentNode.querySelector('.signup-msg');
-        if (prev) prev.remove();
-
-        fetch(kitForm.action, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ email_address: email })
-        })
-        .then(function (res) {
-          if (!res.ok) throw new Error('Request failed');
-          kitForm.reset();
-          showMsg(kitForm, 'success', 'Success! Check your email to confirm your subscription.');
-        })
-        .catch(function () {
-          showMsg(kitForm, 'error', 'Something went wrong. Please try again.');
-        })
-        .finally(function () {
-          btn.disabled = false;
-          btn.textContent = 'Notify Me';
-        });
-      });
-    });
-
-    function showMsg(form, type, text) {
-      var el = document.createElement('p');
-      el.className = 'signup-msg signup-msg--' + type;
-      el.textContent = text;
-      form.parentNode.insertBefore(el, form.nextSibling);
-    }
   </script>
 
 </body>
