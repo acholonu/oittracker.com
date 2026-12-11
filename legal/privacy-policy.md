@@ -8,7 +8,7 @@ title: "Privacy Policy"
 
 **Effective Date:** January 2, 2026
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 11, 2026
 
 Jones Technical Enterprises, LLC ("we," "us," or "our") operates the OIT Tracker mobile application (the "App"). This Privacy Policy explains what information we collect, why we use it, when we disclose it, how long we keep it, and the choices available to you.
 
@@ -44,7 +44,7 @@ Telemetry is buffered while offline and sent when the App has network access.
 
 ### 1.3 Website Waitlist
 
-If you join the waitlist at oittracker.com, we collect your email address and use an email service provider to manage the list and send launch communications. The waitlist does not collect child or health information. You may unsubscribe through any waitlist email.
+Before the App launched, you could join a waitlist at oittracker.com. The waitlist is now closed. If you joined it, we keep your email address and use an email service provider to manage the list and send launch communications. The waitlist did not collect child or health information. You may unsubscribe through any waitlist email.
 
 ---
 
