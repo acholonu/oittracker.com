@@ -8,7 +8,7 @@ title: "Privacy Policy"
 
 **Effective Date:** January 2, 2026
 
-**Last Updated:** December 11, 2026
+**Last Updated:** December 17, 2026
 
 Jones Technical Enterprises, LLC ("we," "us," or "our") operates the OIT Tracker mobile application (the "App"). This Privacy Policy explains what information we collect, why we use it, when we disclose it, how long we keep it, and the choices available to you.
 
@@ -121,6 +121,7 @@ If we discover a breach involving identifiable health information, we will inves
 
 - **Active and inactive accounts:** We retain account and health data while the account is active. If an account remains inactive for an extended period, we may delete the account data after attempting to notify you using available contact information and giving you an opportunity to keep the account active by signing in.
 - **Account deletion:** After you delete an account, we retain account-linked data for a 90-day recovery period and then permanently delete it. Synchronized health records, progress figures calculated from them, and family-sharing records follow this lifecycle.
+- **Entries on a child's shared record:** An entry you add to a child's record that is shared with other caregivers, such as a care instruction you write, is part of that child's record. If you delete your account, the entry stays with the child's record and keeps the name shown on it when you added it. To have your name removed from those entries, email **support@oittracker.com** before you delete your account or within the 90-day recovery period; after that period we can no longer tell which entries were yours.
 - **Product telemetry:** We retain usage analytics and diagnostic events for as long as they are useful for understanding feature use, diagnosing problems, and improving the App. Telemetry already transmitted is not removed by the in-App account-deletion flow. While telemetry remains linkable, contact support before deleting the account if you want us to authenticate and process a deletion request for those records.
 - **Security and change records:** To secure the App and diagnose synchronization problems, we keep a record of which device created, updated, or deleted each item, together with timestamps. These records use internal identifiers and the type of item changed; they do not contain names, notes, or the contents of a record, although the type of item can indicate treatment activity. We retain these records only as long as needed for those purposes and then delete them, and they are also deleted with the rest of your account-linked data when you delete your account.
 - **AI processing:** Our backend does not retain the submitted action-plan image or extraction response. Limited security-related processing by the AI processor may occur as described in Section 2.

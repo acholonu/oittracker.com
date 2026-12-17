@@ -8,7 +8,7 @@ title: "Consumer Health Data Privacy Policy"
 
 **Effective Date:** July 10, 2026
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 17, 2026
 
 This Consumer Health Data Privacy Policy describes how Jones Technical Enterprises, LLC ("we," "us," or "our") collects, uses, and discloses consumer health data through the OIT Tracker mobile application (the "App"). It supplements our [Privacy Policy](https://oittracker.com/legal/privacy-policy) and applies where U.S. state consumer-health-data laws require it.
 
@@ -92,6 +92,8 @@ You may also use these in-App controls:
 - Choose whether to use AI-assisted action-plan entry and withdraw that choice for future documents
 
 We will respond without undue delay and ordinarily within 45 days. When reasonably necessary, we may extend the response period once by another 45 days and will explain the extension within the initial period. Access information is provided without charge up to twice per year, except where applicable law permits a reasonable fee or refusal for manifestly unfounded, excessive, or repetitive requests.
+
+Deleting your account does not remove an entry you added to a child's record that is shared with other caregivers, such as a care instruction you wrote: the entry stays with the child's record and keeps the name shown on it when you added it. To have your name removed from those entries, email **support@oittracker.com** before you delete your account or within the 90-day recovery period; after that period we can no longer tell which entries were yours.
 
 Deletion from an archive or backup may be delayed only as permitted by law. Deletion cannot remove a copy independently retained on another person's device, in an export, printout, screenshot, or outside our systems.
 
