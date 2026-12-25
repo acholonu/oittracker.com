@@ -8,7 +8,7 @@ title: "Privacy Policy"
 
 **Effective Date:** January 2, 2026
 
-**Last Updated:** December 17, 2026
+**Last Updated:** December 25, 2026
 
 Jones Technical Enterprises, LLC ("we," "us," or "our") operates the OIT Tracker mobile application (the "App"). This Privacy Policy explains what information we collect, why we use it, when we disclose it, how long we keep it, and the choices available to you.
 
@@ -155,7 +155,7 @@ The App is designed for parents and guardians to track a child's oral immunother
 
 A child under 13 may not create an account, sign in, accept an invitation, operate the App, or enter information. An authorized minor age 13 or older may use the App only through an invitation initiated by a parent or legal guardian. We do not knowingly collect information directly from children under 13. If we learn that a child under 13 used the App or submitted information directly, we will disable access and take appropriate steps, which may include notifying the parent or guardian and deleting information collected directly from the child.
 
-Parents may review a child's information in the App, delete eligible child or account records, and contact us at **support@oittracker.com**. If you believe a child under 13 has used the App directly, contact us.
+Parents may review a child's information and delete eligible records in the App, and may delete an account their child uses from the child's device. For help, or if you believe a child under 13 has used the App directly, contact us at **support@oittracker.com**.
 
 ---
 
