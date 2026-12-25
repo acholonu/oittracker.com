@@ -94,6 +94,15 @@ is fully gone once you uninstall the app.
 If you have an active subscription, cancel it separately in your Apple ID
 settings — deleting your account does not cancel Apple billing.
 
+### How do I delete my child's account?
+
+If your child signs in on their own phone, open OIT Tracker on that phone. Go
+to **Settings**, tap **Account**, then **Delete Account**. The records in your
+account are kept.
+
+To remove only their access, use your own phone. Go to **Settings**, tap
+**Account**, then tap the trash icon next to their email under **Family**.
+
 ### Is my child's health information private?
 
 Yes. Photos of your child — profile photos and reaction photos — stay on your
